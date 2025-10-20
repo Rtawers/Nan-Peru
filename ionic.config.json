@@ -1,0 +1,7 @@
+{
+  "name": "nan-peru",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
