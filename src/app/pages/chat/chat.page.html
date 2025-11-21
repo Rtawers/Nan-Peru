@@ -1,0 +1,35 @@
+<!-- En: src/app/pages/chat/chat.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start"><ion-back-button defaultHref="/messaging"></ion-back-button></ion-buttons>
+    <ion-title>{{ chatData?.participante }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <!-- El contenedor de todos los mensajes -->
+  <div class="chat-container">
+    <!-- Repetimos por cada mensaje en nuestra data -->
+    <div *ngFor="let mensaje of chatData?.mensajes" 
+         class="chat-bubble-wrapper"
+         [class.own-message]="mensaje.autor === 'user'">
+      <div class="chat-bubble">
+        <p>{{ mensaje.texto }}</p>
+      </div>
+    </div>
+  </div>
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <ion-toolbar class="chat-input-toolbar">
+    <!-- Usamos un ion-item para el input, que se ve más profesional -->
+    <ion-item lines="none">
+      <ion-input [(ngModel)]="nuevoMensaje" placeholder="Escribe un mensaje..."></ion-input>
+    </ion-item>
+    <ion-buttons slot="end">
+      <ion-button (click)="enviarMensaje()" fill="clear" color="primary">
+        <ion-icon slot="icon-only" name="send"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>

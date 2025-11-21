@@ -1,0 +1,105 @@
+/* ======== HEADER / BACK BUTTON ======== */
+ion-header {
+  --background: #ffffff;
+}
+
+ion-toolbar {
+  --background: #ffffff;
+  --border-width: 0;
+}
+
+ion-button {
+  --padding-start: 8px;
+  --padding-end: 8px;
+}
+
+/* ======== STEPPER ======== */
+.stepper {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0 15px;
+  background: #fff;
+  border-bottom: 1px solid #e4e4e4;
+}
+
+.step {
+  font-size: 13px;
+  color: #999;
+  padding: 4px 10px;
+  border-radius: 20px;
+  transition: 0.25s ease;
+}
+
+.step.active {
+  background: #4a7bff15;
+  color: #3b5bff;
+  font-weight: 600;
+}
+
+/* ======== CONTENT GENERAL ======== */
+h3 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #1f1f1f;
+}
+
+ion-item {
+  --inner-padding-top: 6px;
+  --inner-padding-bottom: 6px;
+}
+
+/* ======== MÉTODO DE PAGO ======== */
+ion-radio-group ion-item {
+  border-radius: 10px;
+  margin-bottom: 10px;
+  --background: #fafafa;
+  transition: 0.2s ease;
+}
+
+ion-radio-group ion-item:hover {
+  --background: #f2f4ff;
+}
+
+/* ======== DETALLES DE TARJETA ======== */
+ion-input {
+  margin-top: 5px;
+}
+
+ion-item ion-input {
+  --highlight-color-focused: #4a7bff;
+}
+
+/* ======== CONFIRMACIÓN ======== */
+.confirmation-details {
+  background: #fff;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 4px 10px #0001;
+}
+
+.total-row {
+  margin-top: 10px;
+  border-top: 1px solid #eaeaea;
+  padding-top: 10px;
+}
+
+.total-row h3 {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* ======== FOOTER ======== */
+ion-footer {
+  background: #fff;
+  border-top: 1px solid #e4e4e4;
+}
+
+ion-button {
+  --background: #3b5bff;
+  --background-activated: #1f3cff;
+  --background-hover: #2f49ff;
+  --border-radius: 12px;
+  height: 48px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}

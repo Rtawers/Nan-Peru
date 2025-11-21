@@ -1,0 +1,88 @@
+/* En: src/app/pages/profile/profile.page.scss */
+
+ion-content {
+  --background: #f8f8f8;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+ion-card {
+  box-shadow: none;
+  border-radius: 16px;
+  margin: 0 0 1rem 0;
+}
+
+/* ====== Perfil ====== */
+.profile-header-card {
+  text-align: center;
+  background: white;
+  padding: 1rem;
+
+  ion-avatar {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+  }
+
+  ion-card-title {
+    font-size: 1.5rem;
+  }
+
+  p {
+    color: #555;
+    font-size: 0.9rem;
+  }
+}
+
+/* ====== Suscripción ====== */
+.subscription-card {
+  background: #fffbe6;
+  padding: 0.5rem;
+
+  ion-chip {
+    font-size: 0.8rem;
+  }
+
+  p {
+    font-size: 0.8rem;
+    color: #555;
+  }
+
+  ion-button {
+    font-weight: bold;
+  }
+}
+
+/* ====== Estadísticas ====== */
+.stat-card {
+  background: white;
+  text-align: center;
+  padding: 1rem;
+
+  h4 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--ion-color-primary);
+  }
+
+  p {
+    font-size: 0.8rem;
+    color: #555;
+  }
+}
+
+/* ====== Lista ====== */
+ion-list {
+  background: transparent;
+}
+
+ion-item {
+  --background: white;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+}

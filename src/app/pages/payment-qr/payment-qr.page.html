@@ -1,0 +1,37 @@
+<!-- En: src/app/pages/payment-qr/payment-qr.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start"><ion-back-button defaultHref="/payment"></ion-back-button></ion-buttons>
+    <ion-title>Pagar con {{ metodo | titlecase }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="qr-container">
+    <h2>Escanea para Pagar</h2>
+    <p>Abre tu app de <strong>{{ metodo | titlecase }}</strong> y apunta tu cámara al código QR.</p>
+    
+    <div class="qr-code-wrapper">
+      <img src="/assets/img/qr-placeholder.png" alt="Código QR de ejemplo">
+    </div>
+    
+    <ion-list lines="none" class="summary">
+      <ion-item>
+        <ion-label>Monto a Pagar</ion-label>
+        <ion-note slot="end">S/ {{ precio }}</ion-note>
+      </ion-item>
+      <ion-item>
+        <ion-label>Concepto</ion-label>
+        <ion-note slot="end">{{ titulo }}</ion-note>
+      </ion-item>
+    </ion-list>
+  </div>
+</ion-content>
+
+<ion-footer class="ion-no-border ion-padding">
+  <ion-toolbar>
+    <ion-button expand="block" (click)="confirmarPago()">
+      Ya realicé el pago
+    </ion-button>
+  </ion-toolbar>
+</ion-footer>

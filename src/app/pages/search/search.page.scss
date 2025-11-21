@@ -1,0 +1,34 @@
+// En: src/app/pages/search/search.page.scss
+ion-content { --background: #f8f8f8; }
+ion-toolbar { --background: #f8f8f8; ion-title { font-weight: bold; } }
+h2 { font-size: 1.2rem; font-weight: bold; display: flex; align-items: center; ion-icon { margin-right: 8px; color: var(--ion-color-primary); } }
+.section-title { margin-top: 2rem; }
+
+ion-segment {
+  --background: #eef2ff;
+  border-radius: 12px;
+  ion-segment-button {
+    --indicator-color: var(--ion-color-primary);
+    --color: #6366f1;
+    --color-checked: white;
+    font-weight: 600;
+  }
+}
+
+ion-list {
+  background: transparent;
+  ion-item {
+    --background: white;
+    border-radius: 16px;
+    margin-bottom: 12px;
+    ion-thumbnail { width: 80px; height: 80px; --border-radius: 12px; }
+  }
+}
+
+.planner-card {
+  --background: white;
+  border-radius: 16px;
+  ion-card-title { font-size: 1.2rem; font-weight: bold; }
+  ion-item { --background: #f9f9f9; border-radius: 10px; margin-bottom: 1rem; }
+  ion-button { margin-top: 1rem; --border-radius: 10px; }
+}

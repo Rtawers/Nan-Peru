@@ -1,0 +1,48 @@
+<!-- En: src/app/pages/itinerary/itinerary.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Mi Itinerario</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-segment [(ngModel)]="segment" mode="md">
+    <ion-segment-button value="proximos">Próximos</ion-segment-button>
+    <ion-segment-button value="realizados">Realizados</ion-segment-button>
+  </ion-segment>
+
+  <div [ngSwitch]="segment">
+
+    <!-- Pestaña Próximos -->
+    <ion-list *ngSwitchCase="'proximos'">
+      <ion-list-header>
+        <ion-label>Actividades Programadas</ion-label>
+      </ion-list-header>
+      <ion-item *ngFor="let item of itinerario.proximos" lines="full">
+        <ion-note slot="start">{{ item.hora }}</ion-note>
+        <ion-label>
+          <h2>{{ item.actividad }}</h2>
+          <p>{{ item.lugar }}</p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+
+    <!-- Pestaña Realizados -->
+    <ion-list *ngSwitchCase="'realizados'">
+      <ion-list-header>
+        <ion-label>Actividades Completadas</ion-label>
+      </ion-list-header>
+      <ion-item *ngFor="let item of itinerario.realizados" lines="full">
+        <ion-icon name="checkmark-circle" slot="start" color="success"></ion-icon>
+        <ion-label>
+          <h2>{{ item.actividad }}</h2>
+          <p>{{ item.lugar }}</p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+
+  </div>
+</ion-content>

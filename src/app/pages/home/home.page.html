@@ -1,0 +1,155 @@
+<!-- En: src/app/pages/home/home.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>ÑAN-PERU</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/notifications">
+        <ion-icon slot="icon-only" name="notifications-outline"></ion-icon>
+      </ion-button>
+      <ion-button routerLink="/tabs/profile">
+        <ion-icon slot="icon-only" name="person-circle-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <!-- ====================================================== -->
+  <!-- ================= ESQUELETO DE CARGA ================= -->
+  <!-- ====================================================== -->
+  <div *ngIf="isLoading" class="ion-padding fade-in">
+
+    <!-- Esqueleto Bienvenida -->
+    <ion-card class="welcome-card">
+      <ion-card-content>
+        <h2><ion-skeleton-text [animated]="true" style="width: 60%;"></ion-skeleton-text></h2>
+        <p><ion-skeleton-text [animated]="true" style="width: 80%;"></ion-skeleton-text></p>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Esqueleto Premium -->
+    <ion-card class="premium-card">
+      <ion-item lines="none">
+        <ion-icon name="sparkles-outline" slot="start"></ion-icon>
+        <ion-label>
+          <h3><ion-skeleton-text [animated]="true"></ion-skeleton-text></h3>
+        </ion-label>
+      </ion-item>
+    </ion-card>
+
+    <!-- Lista de Lugares skeleton -->
+    <h2 class="ion-padding-start">
+      <ion-skeleton-text [animated]="true" style="width: 40%;"></ion-skeleton-text>
+    </h2>
+
+    <ion-list>
+      <ion-item *ngFor="let i of [1,2,3]" lines="none">
+        <ion-thumbnail slot="start">
+          <ion-skeleton-text [animated]="true"></ion-skeleton-text>
+        </ion-thumbnail>
+        <ion-label>
+          <h3><ion-skeleton-text [animated]="true" style="width: 50%;"></ion-skeleton-text></h3>
+          <p><ion-skeleton-text [animated]="true" style="width: 90%;"></ion-skeleton-text></p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+  </div>
+
+  <!-- ====================================================== -->
+  <!-- =================== CONTENIDO REAL =================== -->
+  <!-- ====================================================== -->
+  <div *ngIf="!isLoading" class="ion-padding fade-in-up">
+
+    <!-- Tarjeta de Bienvenida -->
+    <ion-card class="welcome-card">
+      <ion-card-content>
+        <h2>¡Bienvenido, {{ userName }}!</h2>
+        <p>Descubre los mejores lugares con tu guía inteligente</p>
+        <div class="trip-info">
+          <span><ion-icon name="location-outline"></ion-icon> Cusco, Perú</span>
+          <span><ion-icon name="calendar-outline"></ion-icon> 3 días</span>
+        </div>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Tarjeta Premium -->
+    <ion-card class="premium-card">
+      <ion-item lines="none">
+        <ion-icon name="sparkles-outline" slot="start"></ion-icon>
+        <ion-label>
+          <h3>Mejora tu experiencia</h3>
+          <p>Suscríbete a un plan premium</p>
+        </ion-label>
+        <ion-button routerLink="/plans" slot="end" size="small">Ver planes</ion-button>
+      </ion-item>
+    </ion-card>
+
+    <!-- Botones -->
+    <ion-grid class="action-buttons">
+      <ion-row>
+        <ion-col>
+          <ion-button fill="outline" expand="block" routerLink="/tabs/search">
+            <ion-icon slot="start" name="paper-plane-outline"></ion-icon>
+            Planificar Ruta
+          </ion-button>
+        </ion-col>
+        <ion-col>
+          <ion-button fill="outline" expand="block" routerLink="/tabs/scan">
+            <ion-icon slot="start" name="camera-outline"></ion-icon>
+            Reconocer Lugar
+          </ion-button>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <!-- Itinerario -->
+    <ion-card class="itinerary-card fade-in">
+      <ion-card-header>
+        <ion-card-title>
+          <ion-icon name="time-outline"></ion-icon> Itinerario de Hoy
+        </ion-card-title>
+      </ion-card-header>
+
+      <ion-list>
+        <ion-item *ngFor="let item of itinerario" lines="none">
+          <ion-label>
+            <p>{{ item.hora }}</p>
+            <h3>{{ item.actividad }}</h3>
+          </ion-label>
+          <ion-icon name="alert-circle-outline" slot="end" color="warning"></ion-icon>
+        </ion-item>
+      </ion-list>
+
+      <ion-button expand="block" fill="clear" routerLink="/itinerary">
+        Ver itinerario completo
+      </ion-button>
+    </ion-card>
+
+    <!-- Lugares Populares -->
+    <div class="popular-places fade-in-up">
+      <h2>Lugares Populares</h2>
+
+      <ion-list>
+        <ion-item *ngFor="let lugar of lugares" [routerLink]="['/place-detail', lugar.id]" button="true" lines="none">
+          <ion-thumbnail slot="start">
+            <img [src]="lugar.imagen" />
+          </ion-thumbnail>
+
+          <ion-label>
+            <h3>{{ lugar.nombre }}</h3>
+            <p class="description">{{ lugar.descripcion }}</p>
+            <div class="details">
+              <span>⭐ {{ lugar.rating }}</span>
+              <ion-chip>{{ lugar.categoria }}</ion-chip>
+            </div>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+    </div>
+
+  </div>
+</ion-content>

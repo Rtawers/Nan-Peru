@@ -1,0 +1,119 @@
+/* En: src/app/pages/itinerary/itinerary.page.scss */
+
+/* ---------- ENCABEZADO ---------- */
+ion-header {
+  --background: var(--ion-color-primary);
+
+  ion-toolbar {
+    --background: var(--ion-color-primary);
+    color: #fff;
+
+    ion-title {
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: #fff;
+    }
+
+    /* 🔹 Corregimos el color del botón “Back” */
+    ion-buttons {
+      ion-back-button {
+        --color: #fff; /* texto e ícono blancos */
+        --icon-color: #fff;
+      }
+    }
+  }
+}
+
+/* ---------- SEGMENTO ---------- */
+ion-segment {
+  margin: 12px auto;
+  width: 90%;
+  border-radius: 12px;
+  --background: #f1f3f5;
+
+  ion-segment-button {
+    --indicator-color: var(--ion-color-primary);
+    --color-checked: #fff;
+    --color: var(--ion-color-medium);
+    text-transform: capitalize;
+    font-weight: 500;
+    transition: 0.3s;
+
+    &.segment-button-checked {
+      background-color: var(--ion-color-primary);
+      border-radius: 10px;
+    }
+  }
+}
+
+/* ---------- LISTAS ---------- */
+ion-list {
+  margin: 12px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: 0.3s ease-in-out;
+
+  ion-list-header {
+    background: #f9f9f9;
+    border-bottom: 1px solid #e0e0e0;
+    ion-label {
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--ion-color-dark);
+    }
+  }
+
+  ion-item {
+    --padding-start: 16px;
+    --inner-padding-end: 12px;
+    --background: transparent;
+    transition: background 0.2s;
+
+    &:hover {
+      --background: #f3f6f9;
+    }
+
+    ion-note {
+      font-size: 0.9rem;
+      color: var(--ion-color-medium);
+      font-weight: 500;
+    }
+
+    ion-label {
+      h2 {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 4px;
+        color: var(--ion-color-dark);
+      }
+      p {
+        font-size: 0.85rem;
+        color: var(--ion-color-medium);
+      }
+    }
+
+    ion-icon {
+      font-size: 1.4rem;
+    }
+  }
+}
+
+/* ---------- EFECTOS ---------- */
+ion-content {
+  --background: #f6f8fa;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Animación de aparición suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

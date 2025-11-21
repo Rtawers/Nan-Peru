@@ -1,0 +1,33 @@
+<!-- En: src/app/pages/auth/login/login.page.html -->
+<ion-content>
+  <div class="login-container">
+
+    <div class="header-section">
+      <img src="assets/icon/logo-removebg-preview.png" alt="Ñan Perú Logo" class="logo">
+      <p class="slogan">“Conecta con la cultura, explora a tu ritmo”</p>
+    </div> 
+
+    <div class="form-card">
+      <h2>ÑAN-PERU</h2>
+      <p>Ingresa a tu cuenta para continuar</p>
+
+      <ion-item lines="none">
+        <!-- Usamos ngModel para enlazar el valor -->
+        <ion-input label="Email" label-placement="floating" [(ngModel)]="email" type="email"></ion-input>
+      </ion-item>
+      
+      <ion-item lines="none">
+        <!-- Usamos ngModel para enlazar el valor -->
+        <ion-input label="Contraseña" label-placement="floating" [(ngModel)]="password" type="password"></ion-input>
+      </ion-item>
+
+      <ion-button expand="block" (click)="onLogin()">
+        Iniciar Sesión
+      </ion-button>
+
+      <div class="register-link">
+        <p>¿No tienes cuenta? <a routerLink="/register">Regístrate</a></p>
+      </div>
+    </div>
+  </div>
+</ion-content>

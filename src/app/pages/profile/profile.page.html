@@ -1,0 +1,50 @@
+<!-- En: src/app/pages/profile/profile.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start"><ion-back-button defaultHref="/tabs/home"></ion-back-button></ion-buttons>
+    <ion-title>Perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <!-- Usamos *ngIf para esperar a que los datos carguen -->
+  <div *ngIf="profileData" class="ion-padding">
+
+    <ion-card class="profile-header-card">
+      <ion-avatar><img [src]="profileData.avatar" /></ion-avatar>
+      <ion-card-header>
+        <ion-card-title>{{ profileData.nombre }}</ion-card-title>
+        <ion-card-subtitle>{{ profileData.titulo }}</ion-card-subtitle>
+        <p><ion-icon name="walk-outline"></ion-icon> {{ profileData.ciudadesVisitadas }} ciudades visitadas</p>
+      </ion-card-header>
+    </ion-card>
+
+    <ion-card class="subscription-card">
+      <ion-card-header>
+        <ion-chip [color]="profileData.suscripcion.status === 'Activo' ? 'success' : 'warning'">{{ profileData.suscripcion.status }}</ion-chip>
+        <ion-card-title>{{ profileData.suscripcion.plan }}</ion-card-title>
+        <p>Próximo cobro: {{ profileData.suscripcion.proximoCobro }}</p>
+      </ion-card-header>
+      <ion-button fill="clear">Gestionar suscripción</ion-button>
+    </ion-card>
+
+    <h2>Estadísticas de Viaje</h2>
+    <ion-grid>
+      <ion-row>
+        <ion-col size="6"><ion-card class="stat-card"><h4>{{ profileData.estadisticas.lugaresVisitados }}</h4><p>Lugares visitados</p></ion-card></ion-col>
+        <ion-col size="6"><ion-card class="stat-card"><h4>{{ profileData.estadisticas.fotosTomadas }}</h4><p>Fotos tomadas</p></ion-card></ion-col>
+        <ion-col size="6"><ion-card class="stat-card"><h4>{{ profileData.estadisticas.calificacionPromedio }}</h4><p>Calificación promedio</p></ion-card></ion-col>
+        <ion-col size="6"><ion-card class="stat-card"><h4>{{ profileData.estadisticas.rutasCompletadas }}</h4><p>Rutas completadas</p></ion-card></ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <h2>Preferencias</h2>
+    <ion-list>
+      <ion-item><ion-label>Presupuesto preferido</ion-label><ion-chip slot="end">{{ profileData.preferencias.presupuesto }}</ion-chip></ion-item>
+      <ion-item><ion-label>Idioma</ion-label><ion-note slot="end">{{ profileData.preferencias.idioma }}</ion-note></ion-item>
+      <ion-item><ion-label>Notificaciones</ion-label><ion-toggle slot="end" [checked]="profileData.preferencias.notificaciones"></ion-toggle></ion-item>
+      <ion-item><ion-label>Modo offline</ion-label><ion-note slot="end">Disponible</ion-note></ion-item>
+    </ion-list>
+
+  </div>
+</ion-content>

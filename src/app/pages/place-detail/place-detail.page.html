@@ -1,0 +1,63 @@
+<!-- En: src/app/pages/place-detail/place-detail.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/home"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <!-- Esperamos a que cargue el lugar -->
+  <ng-container *ngIf="lugar; else loadingTemplate">
+
+    <!-- Imagen principal -->
+    <div class="image-container" [style.background-image]="'url(' + lugar.imagen + ')'">
+      <div class="image-overlay"></div>
+      <div class="header-content">
+        <h1>{{ lugar.nombre }}</h1>
+        <ion-chip>{{ lugar.categoria }}</ion-chip>
+      </div>
+    </div>
+
+    <div class="ion-padding content-section">
+
+      <!-- Rating y presupuesto -->
+      <div class="details-bar">
+        <span>⭐ {{ lugar.rating }}</span>
+        <span>
+          <ion-icon name="cash-outline"></ion-icon>
+          {{ lugar.presupuesto | titlecase }}
+        </span>
+      </div>
+      
+      <!-- Descripción -->
+      <h2>Acerca de</h2>
+      <p>{{ lugar.descripcion }}</p>
+
+      <!-- Mapa -->
+      <h2>Ubicación</h2>
+      <div class="map-placeholder">
+        <div id="mapDetail" class="map-container"></div>
+      </div>
+
+    </div>
+
+  </ng-container>
+
+  <!-- Loading Template -->
+  <ng-template #loadingTemplate>
+    <div class="ion-padding">Cargando...</div>
+  </ng-template>
+
+</ion-content>
+
+<!-- Footer con el botón de reserva -->
+<ion-footer *ngIf="lugar" class="ion-no-border">
+  <ion-toolbar>
+    <ion-button expand="block" (click)="reservar()">
+      Reservar Ahora
+    </ion-button>
+  </ion-toolbar>
+</ion-footer>

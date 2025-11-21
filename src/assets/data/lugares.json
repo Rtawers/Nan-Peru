@@ -1,0 +1,95 @@
+[
+  {
+    "id": "mp01",
+    "nombre": "Machu Picchu",
+    "descripcion": "Una majestuosa ciudadela inca enclavada entre montañas y envuelta en neblina sagrada. Su arquitectura ancestral y paisajes imponentes crean una atmósfera mística que invita a conectarse con la historia y la naturaleza.",
+    "imagen": "assets/img/machu-picchu.jpg",
+    "categoria": "Histórico",
+    "rating": 4.9,
+    "presupuesto": "medio",
+    "coordenadas": { "lat": -13.1631, "lon": -72.5450 }
+  },
+  {
+    "id": "hu01",
+    "nombre": "Oasis de Huacachina",
+    "descripcion": "Un pequeño paraíso escondido en pleno desierto: aguas tranquilas rodeadas por imponentes dunas doradas. Perfecto para vivir aventuras en sandboard o simplemente disfrutar de un atardecer mágico junto al oasis.",
+    "imagen": "assets/img/huacachina.jpg",
+    "categoria": "Turístico",
+    "rating": 4.7,
+    "presupuesto": "economico",
+    "coordenadas": { "lat": -14.0875, "lon": -75.7628 }
+  },
+  {
+    "id": "pi01",
+    "nombre": "Playa de Pimentel",
+    "descripcion": "Un tradicional balneario lambayecano donde las olas se combinan con el encanto de los muelles y caballitos de totora. Ideal para relajarse, pasear frente al mar y disfrutar de la esencia costera del norte del Perú.",
+    "imagen": "assets/img/Pimentel.jpg",
+    "categoria": "Cultural",
+    "rating": 4.4,
+    "presupuesto": "economico",
+    "coordenadas": { "lat": -6.8378, "lon": -79.9344 }
+  },
+  {
+    "id": "pa01",
+    "nombre": "Plaza de Armas de Cusco",
+    "descripcion": "El corazón vibrante de la antigua capital del Tahuantinsuyo. Rodeada de construcciones coloniales, templos y calles de piedra, es un punto lleno de vida, historia y cultura que encanta a cada visitante.",
+    "imagen": "assets/img/plaza-cusco.jpg",
+    "categoria": "Cultural",
+    "rating": 4.7,
+    "presupuesto": "medio",
+    "coordenadas": { "lat": -13.5168, "lon": -71.9784 }
+  },
+   {
+    "id": "lh01",
+    "nombre": "Líneas de Nazca",
+    "descripcion": "Enigmáticos geoglifos trazados hace miles de años sobre el desierto peruano. Desde el cielo revelan figuras fascinantes cuya perfección y misterio continúan asombrando al mundo entero.",
+    "imagen": "assets/img/lineas-nazca.jpg",
+    "categoria": "Turístico",
+    "rating": 4.5,
+    "presupuesto": "premium",
+    "coordenadas": { "lat": -14.7388, "lon": -75.1311 }
+  },
+  {
+    "id": "ag01",
+    "nombre": "Restaurante Astrid & Gastón",
+    "descripcion": "Una experiencia culinaria de alto nivel que rinde homenaje a la gastronomía peruana. Platos creativos, ingredientes excepcionales y un ambiente elegante que transforma cada visita en un recuerdo memorable.",
+    "imagen": "assets/img/astrid-gaston.jpg",
+    "categoria": "Gastronomía",
+    "rating": 4.8,
+    "presupuesto": "premium",
+    "coordenadas": { "lat": -12.1009, "lon": -77.0315 }
+  },
+  {
+    "id": "ma02",
+    "nombre": "Restaurante PRAIA",
+    "descripcion": "Sabores marinos reinventados con un toque contemporáneo. Un lugar acogedor donde los ingredientes locales se convierten en platos frescos, vibrantes y llenos de identidad peruana.",
+    "imagen": "assets/img/PRAIA-restaurante.jpg",
+    "categoria": "Gastronomía",
+    "rating": 4.7,
+    "presupuesto": "economico",
+    "coordenadas": { "lat": -12.1287, "lon": -77.0305 }
+  },
+  {
+    "id": "ce01",
+    "nombre": "Restaurante Central",
+    "descripcion": "Una propuesta gastronómica que viaja a través de los ecosistemas del Perú. Liderado por Virgilio Martínez, ofrece una experiencia única que combina innovación, naturaleza y cultura en cada plato.",
+    "imagen": "assets/img/Central.jpg",
+    "categoria": "Gastronomía",
+    "rating": 4.9,
+    "presupuesto": "medio",
+    "coordenadas": { "lat": -12.1197, "lon": -77.0321 }
+  },
+  {
+    "id": "ma01",
+    "nombre": "Restaurante Maido",
+    "descripcion": "Un referente mundial de la cocina Nikkei, donde tradición japonesa y sazón peruana se fusionan a la perfección. Cada plato sorprende con creatividad, técnica impecable y sabores inolvidables.",
+    "imagen": "assets/img/maido.jpg",
+    "categoria": "Gastronomía",
+    "rating": 4.9,
+    "presupuesto": "premium",
+    "coordenadas": { "lat": -12.1018, "lon": -77.0264 }
+  }
+
+
+
+]

@@ -1,0 +1,17 @@
+// En: src/app/pages/reservations/reservations.page.scss
+ion-segment { --background: #f8f8f8; }
+
+.reservation-card {
+  --background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+  margin: 1rem 0;
+  ion-card-header { display: flex; justify-content: space-between; align-items: flex-start; }
+  ion-chip { font-size: 0.8rem; height: 28px; }
+  p { display: flex; align-items: center; color: #555; ion-icon { margin-right: 8px; } }
+  ion-button { margin-top: 1rem; }
+}
+
+.cancelled { opacity: 0.7; }
+
+.empty-state { text-align: center; margin-top: 4rem; color: #999; ion-icon { font-size: 4rem; } }

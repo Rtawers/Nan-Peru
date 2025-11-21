@@ -1,0 +1,87 @@
+<!-- En: src/app/pages/reservations/reservations.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start"><ion-back-button defaultHref="/tabs/home"></ion-back-button></ion-buttons>
+    <ion-title>Mis reservas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <!-- Mostramos el número de items en cada pestaña -->
+  <ion-segment [(ngModel)]="segment" mode="md">
+    <ion-segment-button value="proximas">Próximas ({{ proximas.length }})</ion-segment-button>
+    <ion-segment-button value="pasadas">Pasadas ({{ pasadas.length }})</ion-segment-button>
+    <ion-segment-button value="canceladas">Canceladas ({{ canceladas.length }})</ion-segment-button>
+  </ion-segment>
+
+  <div [ngSwitch]="segment" class="ion-padding">
+    
+    <!-- Pestaña Próximas -->
+    <div *ngSwitchCase="'proximas'">
+      <!-- Mensaje si la lista está vacía -->
+      <div *ngIf="proximas.length === 0" class="empty-state">No tienes reservas próximas.</div>
+
+      <ion-card *ngFor="let r of proximas" class="reservation-card">
+        <ion-card-header>
+          <ion-card-title>{{ r.titulo }}</ion-card-title>
+          <ion-chip [color]="r.status === 'confirmado' ? 'success' : 'warning'">{{ r.status }}</ion-chip>
+        </ion-card-header>
+        <ion-card-content>
+          <p><ion-icon name="calendar-outline"></ion-icon> {{ r.fecha }}</p>
+          <p><ion-icon name="people-outline"></ion-icon> {{ r.participantes }}</p>
+          
+          <!-- ===== BOTONES CONECTADOS ===== -->
+          <ion-grid>
+  <ion-row>
+    <!-- Columna para el botón de Cancelar (siempre visible) -->
+    <ion-col>
+      <ion-button expand="block" fill="outline" color="danger" size="small" (click)="cancelarReserva(r)">
+        Cancelar
+      </ion-button>
+    </ion-col>
+
+    <!-- Columna para el botón de Pagar/Ver Detalle -->
+    <ion-col>
+      <!-- Si el estado es 'pendiente', muestra "Confirmar pago" -->
+      <ion-button *ngIf="r.status === 'pendiente'" expand="block" size="small" (click)="confirmarPagoReserva(r)">
+        Confirmar pago
+      </ion-button>
+      
+      <!-- Si el estado es 'confirmado', muestra "Ver Pago" (o un texto similar) -->
+      <!-- Por ahora, este botón no hará nada, pero es visualmente correcto -->
+      <ion-button *ngIf="r.status === 'confirmado'" expand="block" size="small" fill="clear">
+        Pago Confirmado
+      </ion-button>
+    </ion-col>
+  </ion-row>
+</ion-grid>
+        </ion-card-content>
+      </ion-card>
+    </div>
+
+    <!-- Pestaña Pasadas -->
+    <div *ngSwitchCase="'pasadas'">
+      <div class="empty-state">
+        <ion-icon name="archive-outline"></ion-icon>
+        <h3>No tienes reservas pasadas</h3>
+        <p>Aquí aparecerán tus experiencias completadas.</p>
+      </div>
+    </div>
+
+    <!-- Pestaña Canceladas -->
+    <div *ngSwitchCase="'canceladas'">
+      <div *ngIf="canceladas.length === 0" class="empty-state">No tienes reservas canceladas.</div>
+
+      <ion-card *ngFor="let r of canceladas" class="reservation-card cancelled">
+        <ion-card-header>
+          <ion-card-title>{{ r.titulo }}</ion-card-title>
+          <ion-chip color="danger">{{ r.status }}</ion-chip>
+        </ion-card-header>
+        <ion-card-content>
+          <p><ion-icon name="calendar-outline"></ion-icon> {{ r.fecha }}</p>
+        </ion-card-content>
+      </ion-card>
+    </div>
+    
+  </div>
+</ion-content>

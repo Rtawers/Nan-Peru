@@ -1,0 +1,238 @@
+// En: src/app/pages/home/home.page.scss
+
+// =====================================================
+// ============== ANIMACIONES AÑADIDAS =================
+// =====================================================
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+/* Animación progresiva para ítems (stagger) */
+.stagger-item {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.stagger-item:nth-child(1) { animation-delay: 0.05s; }
+.stagger-item:nth-child(2) { animation-delay: 0.10s; }
+.stagger-item:nth-child(3) { animation-delay: 0.15s; }
+.stagger-item:nth-child(4) { animation-delay: 0.20s; }
+.stagger-item:nth-child(5) { animation-delay: 0.25s; }
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// =====================================================
+// ========== CONFIGURACIÓN GENERAL DE LA PÁGINA ========
+// =====================================================
+
+:host {
+  ion-content {
+    --background: #f8f8f8; // Fondo gris claro
+  }
+
+  ion-toolbar {
+    --background: #f8f8f8; // El mismo fondo para el header
+    ion-title {
+      font-weight: bold;
+    }
+  }
+
+  h2, h3 {
+    font-weight: bold;
+  }
+}
+
+// =====================================================
+// ======================= TARJETAS =====================
+// =====================================================
+
+ion-card {
+  box-shadow: none !important;
+  border-radius: 16px;
+  margin-left: 0;
+  margin-right: 0;
+  margin-bottom: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  }
+}
+
+// --- Tarjeta de Bienvenida ---
+.welcome-card {
+  background: #fff5f5;
+
+  ion-card-content {
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    p {
+      color: #555;
+    }
+
+    .trip-info {
+      display: flex;
+      gap: 16px;
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: #555;
+
+      span {
+        display: flex;
+        align-items: center;
+
+        ion-icon {
+          margin-right: 4px;
+        }
+      }
+    }
+  }
+}
+
+// --- Tarjeta Premium ---
+.premium-card {
+  background: #fffbe6;
+
+  ion-item {
+    --background: transparent;
+
+    p {
+      font-size: 0.8rem;
+    }
+
+    ion-button {
+      --background: #f9d423;
+      --color: #333;
+      --border-radius: 8px;
+      font-weight: 600;
+      transition: transform 0.25s;
+
+      &:hover {
+        transform: scale(1.04);
+      }
+    }
+  }
+}
+
+// =====================================================
+// ================= BOTONES DE ACCIÓN =================
+// =====================================================
+
+.action-buttons ion-button {
+  --border-radius: 12px;
+  --border-color: #ddd;
+  --color: #333;
+  height: 60px;
+  text-transform: none;
+  font-weight: 600;
+  background: white;
+  transition: transform 0.25s ease, background 0.25s ease;
+
+  &:hover {
+    background: #fafafa;
+    transform: translateY(-3px);
+  }
+}
+
+// =====================================================
+// ==================== ITINERARIO ======================
+// =====================================================
+
+.itinerary-card {
+  background: white;
+  border: 1px solid #eee;
+
+  ion-card-title {
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+
+    ion-icon {
+      margin-right: 8px;
+    }
+  }
+
+  ion-list {
+    background: transparent;
+  }
+
+  ion-item {
+    --background: #f9f9f9;
+    border-radius: 10px;
+    margin: 0 8px 8px;
+
+    p {
+      color: #888;
+    }
+  }
+}
+
+// =====================================================
+// ================== LUGARES POPULARES =================
+// =====================================================
+
+.popular-places {
+
+  h2 {
+    font-size: 1.2rem;
+    padding-left: 4px;
+  }
+
+  ion-list {
+    background: transparent;
+  }
+
+  ion-item {
+    --background: white;
+    border: 1px solid #eee;
+    border-radius: 16px;
+    margin-bottom: 12px;
+    --inner-padding-end: 8px;
+    --padding-start: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    ion-thumbnail {
+      width: 80px;
+      height: 80px;
+      --border-radius: 12px;
+    }
+
+    &:hover {
+      transform: scale(1.02);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+
+    .details {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+    }
+  }
+}

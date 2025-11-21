@@ -1,0 +1,8 @@
+{
+  "participante": "Reservas",
+  "mensajes": [
+    { "autor": "user", "texto": "Hola, ¿podrían enviarme el comprobante de mi tour a Machu Picchu?" },
+    { "autor": "reservas", "texto": "¡Claro! El Boucher de su comprobante se encuentra en su correo electrónico." },
+    { "autor": "reservas", "texto": "Que tenga un excelente viaje." }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Plan Explorador",
+    "precio": "9.99",
+    "descripcion": "Para viajeros que quieren descubrir más.",
+    "incluye": [
+      { "texto": "Acceso a información básica de sitios turísticos", "activo": true },
+      { "texto": "Planificación de rutas avanzadas", "activo": true },
+      { "texto": "Reconocimiento visual completo", "activo": true },
+      { "texto": "Soporte por chat 24/7", "activo": true },
+      { "texto": "Contenido exclusivo", "activo": false },
+      { "texto": "Descuentos en reservas", "activo": false },
+      { "texto": "Acceso sin conexión", "activo": false },
+      { "texto": "Guías de audio", "activo": false }
+    ]
+  },
+  {
+    "nombre": "Plan Premium",
+    "precio": "19.99",
+    "descripcion": "La experiencia completa para conocedores.",
+    "incluye": [
+      { "texto": "Acceso a información básica de sitios turísticos", "activo": true },
+      { "texto": "Planificación de rutas personalizadas", "activo": true },
+      { "texto": "Reconocimiento visual completo", "activo": true },
+      { "texto": "Soporte por chat 24/7", "activo": true },
+      { "texto": "Contenido exclusivo", "activo": true },
+      { "texto": "Descuentos en reservas", "activo": true },
+      { "texto": "Acceso sin conexión", "activo": true },
+      { "texto": "Guías de audio", "activo": true }
+    ]
+  }
+]

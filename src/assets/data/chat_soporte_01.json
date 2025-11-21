@@ -1,0 +1,7 @@
+{
+  "participante": "Soporte Técnico",
+  "mensajes": [
+    { "autor": "user", "texto": "Tengo un problema con mi reserva." },
+    { "autor": "soporte", "texto": "Hola user buen día, el 10/07/2025 la app está funcionando correctamente." }
+  ]
+}

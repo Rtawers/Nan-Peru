@@ -1,0 +1,61 @@
+// En: src/app/pages/chat/chat.page.scss
+
+ion-content {
+  // Un color de fondo muy suave para el chat
+  --background: #f4f5f8;
+}
+
+.chat-container {
+  padding-bottom: 10px; // Espacio para que el último mensaje no quede pegado
+}
+
+// El contenedor de cada burbuja
+.chat-bubble-wrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+
+  .chat-bubble {
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 20px;
+    line-height: 1.4;
+    word-wrap: break-word; // Para textos largos
+
+    // Quitamos el margen por defecto del párrafo
+    p { margin: 0; }
+  }
+}
+
+// Estilo para TUS mensajes (a la derecha)
+.chat-bubble-wrapper.own-message {
+  align-items: flex-end; // Alinea la burbuja a la derecha
+
+  .chat-bubble {
+    background: var(--ion-color-primary);
+    color: white;
+    border-bottom-right-radius: 5px; // Pequeño detalle de estilo de chat
+  }
+}
+
+// Estilo para los mensajes de la OTRA PERSONA (a la izquierda)
+.chat-bubble-wrapper:not(.own-message) {
+  align-items: flex-start; // Alinea la burbuja a la izquierda
+  
+  .chat-bubble {
+    background: #e5e5ea;
+    color: #333;
+    border-bottom-left-radius: 5px;
+  }
+}
+
+// Estilos para la barra de entrada de texto
+.chat-input-toolbar {
+  --background: #fff;
+  padding: 5px;
+  ion-item {
+    --background: #f4f5f8;
+    border-radius: 25px;
+    --padding-start: 16px;
+  }
+}

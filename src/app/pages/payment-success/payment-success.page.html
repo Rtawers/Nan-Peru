@@ -1,0 +1,31 @@
+<!-- En: src/app/pages/payment-success/payment-success.page.html -->
+<ion-content class="ion-padding">
+  <!-- Solo mostramos el contenido si tenemos datos -->
+  <div *ngIf="detalleConfirmacion" class="success-container">
+    
+    <ion-icon name="checkmark-circle" color="success"></ion-icon>
+    
+    <h1>{{ detalleConfirmacion.titulo }}</h1>
+    <p>{{ detalleConfirmacion.mensaje }}</p>
+
+    <!-- Mostramos una lista con los detalles -->
+    <ion-list lines="none" class="details-list">
+      <ion-item>
+        <ion-label>Número de orden:</ion-label>
+        <ion-note slot="end">{{ detalleConfirmacion.numeroOrden }}</ion-note>
+      </ion-item>
+      <ion-item>
+        <ion-label>Total Pagado:</ion-label>
+        <ion-note slot="end">S/ {{ detalleConfirmacion.totalPagado }}</ion-note>
+      </ion-item>
+    </ion-list>
+    
+    <ion-button expand="block" routerLink="/reservations">
+      Ver mis reservas
+    </ion-button>
+    <ion-button expand="block" fill="clear" routerLink="/tabs/home">
+      Volver al inicio
+    </ion-button>
+    
+  </div>
+</ion-content>

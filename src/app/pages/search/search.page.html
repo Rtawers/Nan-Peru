@@ -1,0 +1,72 @@
+<!-- En: src/app/pages/search/search.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start"><ion-menu-button></ion-menu-button></ion-buttons>
+    <ion-title>Planificador de Rutas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="ion-padding">
+
+    <!-- Selector de Presupuesto -->
+    <h2><ion-icon name="cash-outline"></ion-icon> Selecciona tu Presupuesto</h2>
+    <ion-segment [value]="presupuestoSeleccionado" (ionChange)="segmentChanged($event)">
+      <ion-segment-button value="economico">
+        <ion-label>Económico</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="medio">
+        <ion-label>Medio</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="premium">
+        <ion-label>Premium</ion-label>
+      </ion-segment-button>
+    </ion-segment>
+
+    <!-- Recomendaciones -->
+    <h2 class="section-title">Recomendaciones para ti</h2>
+    <!-- Si no hay lugares para ese presupuesto, mostramos un mensaje -->
+    <div *ngIf="lugaresRecomendados.length === 0" class="empty-state">
+      <p>No hay recomendaciones para este presupuesto.</p>
+    </div>
+    <!-- Lista de lugares recomendados -->
+    <ion-list>
+      <ion-item *ngFor="let lugar of lugaresRecomendados" [routerLink]="['/place-detail', lugar.id]" button="true" lines="none">
+        <ion-thumbnail slot="start"><img [src]="lugar.imagen" /></ion-thumbnail>
+        <ion-label>
+          <h3>{{ lugar.nombre }}</h3>
+          <p class="description">{{ lugar.descripcion }}</p>
+          <div class="details"><span>⭐ {{ lugar.rating }}</span></div>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+
+    <!-- Planificador Inteligente -->
+    <ion-card class="planner-card">
+      <ion-card-header>
+        <ion-card-title>Planificador Inteligente</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-item>
+          <ion-select label="Duración" [(ngModel)]="duracion">
+            <ion-select-option value="medio_dia">Medio día</ion-select-option>
+            <ion-select-option value="dia_completo">Día completo</ion-select-option>
+          </ion-select>
+        </ion-item>
+        <ion-item>
+          <ion-select label="Intereses" [(ngModel)]="intereses">
+            <ion-select-option value="ruinas_incas">Histórico</ion-select-option>
+            <ion-select-option value="gastronomia">Gastronomía</ion-select-option>
+            <ion-select-option value="aventura">Turístico</ion-select-option>
+            <ion-select-option value="aventura">Cultural</ion-select-option>
+          </ion-select>
+        </ion-item>
+        <ion-button expand="block" (click)="generarRuta()">
+          <ion-icon slot="start" name="paper-plane"></ion-icon>
+          Generar Ruta Personalizada
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>

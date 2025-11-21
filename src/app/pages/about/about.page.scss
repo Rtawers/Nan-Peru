@@ -1,0 +1,81 @@
+// En: src/app/pages/about/about.page.scss
+
+
+
+
+ion-content {
+  --background: #f8f8f8;
+}
+
+// Estilo para la imagen grande de la cabecera
+.header-image {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  // Capa oscura para dar contraste
+  .overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.3);
+  }
+
+  // Estilo para el logo
+  .logo {
+    width: 120px;
+    height: auto;
+    position: relative; // Para que se ponga encima del overlay
+  }
+}
+
+// Contenedor para que el contenido empiece "encima" de la imagen
+.content-wrapper {
+  margin-top: -30px; // Sube el contenido
+  position: relative; // Lo pone por encima de la imagen
+}
+
+// Estilo general para las tarjetas
+ion-card {
+  --background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+  margin-left: 0;
+  margin-right: 0;
+  margin-bottom: 2rem;
+
+  ion-card-title {
+    font-weight: bold;
+    font-size: 1.3rem;
+  }
+}
+
+// Estilos para la lista de características
+ion-list-header h2 {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.features-list {
+  background: transparent;
+  margin-bottom: 2rem;
+  
+  ion-item {
+    --background: white;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  }
+}
+
+// Estilo para la tarjeta del equipo
+.team-card {
+  .dev-names {
+    margin-top: 1rem;
+    font-style: italic;
+    color: #555;
+  }
+}

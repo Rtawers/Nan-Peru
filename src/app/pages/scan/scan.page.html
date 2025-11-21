@@ -1,0 +1,26 @@
+<ion-header class="ion-no-border"><ion-toolbar><ion-title>Reconocimiento Visual</ion-title></ion-toolbar></ion-header>
+<ion-content [fullscreen]="true">
+  <div class="ion-padding">
+    <ion-card class="scan-card">
+      <ion-card-content>
+        <ion-icon name="scan-outline"></ion-icon>
+        <h2>Apunta tu cámara hacia cualquier lugar de interés</h2>
+        <p>Reconoceremos monumentos y sitios turísticos</p>
+        <ion-button expand="block" (click)="escanearLugar()">
+          <ion-icon slot="start" name="camera"></ion-icon>
+          Activar cámara
+        </ion-button>
+      </ion-card-content>
+      
+    </ion-card>
+    <ion-card class="history-card">
+      <ion-card-header><ion-card-title>Reconocimientos Recientes</ion-card-title></ion-card-header>
+      <ion-list>
+        <ion-item *ngFor="let item of historial" lines="none">
+          <ion-label><h3>{{ item.nombre }}</h3><p>{{ item.fecha }}</p></ion-label>
+          <ion-note slot="end" color="primary">{{ item.confianza }}</ion-note>
+        </ion-item>
+      </ion-list>
+    </ion-card>
+  </div>
+</ion-content>

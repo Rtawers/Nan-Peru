@@ -1,0 +1,12 @@
+{
+  "proximos": [
+    { "hora": "08:00", "actividad": "Desayuno en Café Ayllu", "lugar": "Cusco Centro" },
+    { "hora": "09:30", "actividad": "Visita a Machu Picchu", "lugar": "Aguas Calientes" },
+    { "hora": "13:00", "actividad": "Almuerzo en mercado San pedro", "lugar": "Cusco" },
+    { "hora": "15:00", "actividad": "Trekking a la Montaña de 7 Colores", "lugar": "Vinicunca" }
+  ],
+  "realizados": [
+    { "hora": "Día 1", "actividad": "Llegada y aclimatación en Cusco", "lugar": "Cusco" },
+    { "hora": "Día 1", "actividad": "Cena en Chicha por Gastón Acurio", "lugar": "Cusco" }
+  ]
+}

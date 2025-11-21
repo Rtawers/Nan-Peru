@@ -1,0 +1,33 @@
+<!-- En: src/app/pages/auth/register/register.page.html -->
+<ion-content>
+  <!-- Contenedor principal para centrar todo -->
+  <div class="register-container">
+
+    <!-- Sección del Logo y Eslogan -->
+    <div class="header-section">
+      <img src="assets/icon/logo-removebg-preview.png" alt="Ñan Perú Logo" class="logo">
+      <p class="slogan">“Conecta con la cultura, explora a tu ritmo”</p>
+    </div>
+
+    <!-- La Tarjeta Flotante del Formulario -->
+    <div class="form-card">
+      <h2>Regístrate</h2>
+      <p>Para comenzar tu aventura en Perú</p>
+
+      <ion-item lines="none"><ion-input label="Nombre completo" label-placement="floating"></ion-input></ion-item>
+      <ion-item lines="none"><ion-input label="Apellidos" label-placement="floating"></ion-input></ion-item>
+      <ion-item lines="none"><ion-input label="Email" label-placement="floating" type="email"></ion-input></ion-item>
+      <ion-item lines="none"><ion-input label="Contraseña" label-placement="floating" type="password"></ion-input></ion-item>
+      <ion-item lines="none"><ion-input label="Confirmar Contraseña" label-placement="floating" type="password"></ion-input></ion-item>
+      
+      <ion-button expand="block" (click)="onRegister()">
+        Registrarse
+      </ion-button>
+
+      <div class="login-link">
+        <p>¿Ya tienes una cuenta? <a routerLink="/login">Inicia sesión</a></p>
+      </div>
+    </div>
+    
+  </div>
+</ion-content>

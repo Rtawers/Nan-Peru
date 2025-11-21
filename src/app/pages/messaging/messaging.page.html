@@ -1,0 +1,20 @@
+<!-- En: src/app/pages/messaging/messaging.page.html -->
+<ion-header class="ion-no-border"><ion-toolbar><ion-buttons slot="start"><ion-back-button defaultHref="/tabs/home"></ion-back-button></ion-buttons><ion-title>Mensajería</ion-title></ion-toolbar></ion-header>
+
+<ion-content>
+  <ion-list *ngIf="mensajes$ | async as conversaciones">
+    <ion-item *ngFor="let c of conversaciones" [routerLink]="['/chat', c.id]" button="true" detail="true">
+      
+      <!-- ===== CAMBIO AQUÍ ===== -->
+      <!-- En lugar de <img>, usamos <ion-icon> para los avatares -->
+      <ion-avatar slot="start">
+        <ion-icon [name]="c.icono" color="primary"></ion-icon>
+      </ion-avatar>
+      
+      <ion-label>
+        <h2>{{ c.emisor }} <ion-badge *ngIf="c.noLeido" color="danger"></ion-badge></h2>
+        <p>{{ c.ultimoMensaje }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

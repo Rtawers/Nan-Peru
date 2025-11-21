@@ -1,0 +1,37 @@
+// En: src/app/pages/payment-success/payment-success.page.scss
+.success-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+  
+  ion-icon {
+    font-size: 6rem;
+  }
+
+  h1 {
+    font-weight: bold;
+    margin-top: 1.5rem;
+  }
+
+  p {
+    color: #555;
+    max-width: 300px;
+    margin-bottom: 2rem;
+  }
+
+  .details-list {
+    width: 100%;
+    max-width: 350px;
+    margin-bottom: 2rem;
+    background: transparent;
+    
+    ion-item {
+      --background: #f9f9f9;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+    }
+  }
+}

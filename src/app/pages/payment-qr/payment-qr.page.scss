@@ -1,0 +1,44 @@
+// En: src/app/pages/payment-qr/payment-qr.page.scss
+ion-toolbar { --background: #f8f8f8; }
+ion-content { --background: #f8f8f8; }
+
+.qr-container {
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  
+  h2 { font-weight: bold; }
+  p { color: #555; }
+  
+  .qr-code-wrapper {
+    flex: 1; // Ocupa el espacio disponible para centrar verticalmente
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 0;
+
+    img {
+      width: 80%;
+      max-width: 300px;
+      border-radius: 12px;
+      border: 1px solid #eee;
+    }
+  }
+
+  .summary {
+    background: transparent;
+    ion-item {
+      --background: white;
+      border-radius: 10px;
+      margin-bottom: 0.5rem;
+      ion-label { font-weight: 500; }
+      ion-note { font-weight: bold; font-size: 1rem; }
+    }
+  }
+}
+
+ion-footer ion-button {
+  height: 50px;
+  --border-radius: 10px;
+}

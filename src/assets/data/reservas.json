@@ -1,0 +1,35 @@
+[
+  {
+    "id": "res001",
+    "titulo": "Tour Machu Picchu",
+    "fecha": "15 Jul 2023 - 07:00 AM",
+    "duracion": "Full day",
+    "participantes": "2 personas",
+    "proveedor": "Inca Tours",
+    "metodoPago": "Visa ****4562",
+    "precioTotal": 450.00,
+    "status": "confirmado"
+  },
+  {
+    "id": "res002",
+    "titulo": "Restaurante Central",
+    "fecha": "16 Jul 2023 - 20:00 PM",
+    "duracion": "2 horas",
+    "participantes": "2 personas",
+    "proveedor": "Central Reservations",
+    "metodoPago": "Pago en el local",
+    "precioTotal": 100.00,
+    "status": "pendiente"
+  },
+  {
+    "id": "res003",
+    "titulo": "Valle Sagrado Full Day",
+    "fecha": "18 Jul 2023 - 08:00 AM",
+    "duracion": "Full day",
+    "participantes": "2 personas",
+    "proveedor": "Inca Tours",
+    "metodoPago": "Visa ****1234",
+    "precioTotal": 380.00,
+    "status": "cancelado"
+  }
+]

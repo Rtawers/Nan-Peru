@@ -1,0 +1,32 @@
+<!-- En: src/app/pages/generated-route/generated-route.page.html -->
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/search"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Ruta Personalizada</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="header-info">
+    <h1>Tu Ruta {{ presupuesto | titlecase }}</h1>
+    <p>Hemos creado un itinerario basado en tus preferencias.</p>
+  </div>
+  
+  <!-- Mostramos un mapa estático (simulación) -->
+ <div id="mapRoute" class="map-container"></div>
+
+  <!-- Lista de paradas en la ruta -->
+  <ion-list lines="none">
+    <ion-item *ngFor="let lugar of ruta; let i = index">
+      <div slot="start" class="stop-number">{{ i + 1 }}</div>
+      <ion-label>
+        <h2>{{ lugar.nombre }}</h2>
+        <h3>{{ lugar.categoria }}</h3>
+        <p>{{ lugar.descripcion }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>
+

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "soporte_01",
+    "emisor": "Soporte Técnico",
+    "ultimoMensaje": "Hola user buen día, el 10/07/2025 la app...",
+    "icono": "headset-outline",
+    "noLeido": true
+  },
+  {
+    "id": "reservas_01",
+    "emisor": "Reservas",
+    "ultimoMensaje": "El Boucher de su comprobante se encuentra en su correo.",
+    "icono": "calendar-outline",
+    "noLeido": false
+  }
+]

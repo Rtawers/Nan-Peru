@@ -1,0 +1,23 @@
+{
+  "nombre": "Daniel Rodriguez",
+  "titulo": "Explorador de los andes",
+  "ciudadesVisitadas": 15,
+  "avatar": "assets/img/avatar.jpg",
+  "suscripcion": {
+    "plan": "Plan Explorador",
+    "status": "Activo",
+    "proximoCobro": "15 de Julio, 2023"
+  },
+  "estadisticas": {
+    "lugaresVisitados": 47,
+    "fotosTomadas": 23,
+    "calificacionPromedio": 8.5,
+    "rutasCompletadas": 12
+  },
+  "preferencias": {
+    "presupuesto": "Medio",
+    "idioma": "Español",
+    "notificaciones": true,
+    "modoOffline": true
+  }
+}

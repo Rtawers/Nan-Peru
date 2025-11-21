@@ -1,0 +1,5 @@
+[
+  { "titulo": "Atracción cercana: Huaca Pucllana", "tiempo": "3 min", "icono": "location", "color": "primary" },
+  { "titulo": "Reserva de tour confirmada", "descripcion": "¡Prepárate para tu Machu Picchu!", "tiempo": "1 h", "icono": "checkmark-circle", "color": "success" },
+  { "titulo": "¡Descubre los mejores museos de Cusco con nuestro recorrido autoguiado!", "tiempo": "2 h", "icono": "map", "color": "tertiary" }
+]

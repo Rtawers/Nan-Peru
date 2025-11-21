@@ -1,0 +1,61 @@
+ion-content {
+  --background: #f8f8f8;
+}
+
+ion-toolbar {
+  --background: #f8f8f8;
+
+  ion-title {
+    font-weight: bold;
+  }
+}
+
+ion-card {
+  box-shadow: none;
+  border-radius: 16px;
+  margin: 0 0 1.5rem 0;
+}
+
+/* ====== Tarjeta de escaneo ====== */
+.scan-card {
+  background: #ffecec;
+  text-align: center;
+  padding: 1rem;
+
+  ion-icon[name="scan-outline"] {
+    font-size: 3rem;
+    color: var(--ion-color-primary);
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 1rem 0;
+  }
+
+  p {
+    color: #555;
+    margin-bottom: 1.5rem;
+  }
+
+  ion-button {
+    --background: #ff7f7f;
+    --color: white;
+    font-weight: bold;
+  }
+}
+
+/* ====== Tarjeta de historial ====== */
+.history-card {
+  background: white;
+
+  ion-list {
+    background: transparent;
+  }
+
+  ion-item {
+    --background: #f9f9f9;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+}

@@ -1,0 +1,67 @@
+ion-toolbar,
+ion-content {
+  --background: #f8f8f8;
+}
+
+/* ─────────── HEADER INFO ─────────── */
+.header-info {
+  text-align: center;
+  margin-bottom: 2rem;
+
+  h1 {
+    font-weight: bold;
+  }
+
+  p {
+    color: #555;
+  }
+}
+
+/* ─────────── MAPA ─────────── */
+.map-placeholder {
+  height: 180px;
+  background: #e0e0e0;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+/* ─────────── LISTA Y ITEMS ─────────── */
+ion-list {
+  background: transparent;
+}
+
+ion-item {
+  --background: white;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  --padding-start: 16px;
+  align-items: flex-start;
+}
+
+/* ─────────── NÚMERO DE PARADA ─────────── */
+.stop-number {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--ion-color-primary);
+  background: #eef2ff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  margin-right: 16px;
+}
+
+.map-container {
+  height: 200px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}

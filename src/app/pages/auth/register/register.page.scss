@@ -1,0 +1,91 @@
+// En: src/app/pages/auth/register/register.page.scss
+
+ion-content {
+  // El fondo de pantalla ocupa todo el espacio
+  --background: url('/assets/img/login-background.jpg') no-repeat center center / cover;
+}
+
+// Contenedor principal para centrar todo
+.register-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; // Centra verticalmente
+  align-items: center;    // Centra horizontalmente
+  min-height: 100%;       // Asegura que ocupe al menos toda la pantalla
+  padding: 1rem;
+}
+
+// Sección del logo y eslogan (idéntica al login)
+.header-section {
+  text-align: center;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  margin-bottom: 2rem;
+
+  .logo {
+    width: 100px;
+    margin-bottom: 1rem;
+  }
+  .slogan {
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+}
+
+// La tarjeta blanca "flotante"
+.form-card {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+
+  h2 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5rem; // Un poco más pequeño para "Regístrate"
+  }
+  p {
+    text-align: center;
+    color: #888;
+    margin-bottom: 1.5rem;
+  }
+}
+
+// Estilo para los inputs (idéntico al login)
+ion-item {
+  --background: #f7f7f7;
+  --padding-start: 16px;
+  --highlight-height: 0;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+// Estilo del botón (idéntico al login)
+ion-button {
+  --background: #a0e698;
+  --color: #1f3a2c;
+  --border-radius: 10px;
+  height: 50px;
+  font-weight: bold;
+  margin-top: 1.5rem;
+}
+
+// Estilo del enlace de login (idéntico al login)
+.login-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  a {
+    color: var(--ion-color-primary);
+    font-weight: bold;
+    text-decoration: none;
+  }
+}
+
+:host {
+  ion-menu {
+    display: none !important;
+  }
+}
